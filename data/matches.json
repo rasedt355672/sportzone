@@ -1,8 +1,8 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-16T23:09:47.779475+00:00",
-  "dateFrom": "2026-12-15",
-  "dateTo": "2026-12-23",
+  "updatedAt": "2026-12-17T03:24:05.261319+00:00",
+  "dateFrom": "2026-12-16",
+  "dateTo": "2026-12-24",
   "matches": [
     {
       "id": 558482,
@@ -159,50 +159,6 @@
       }
     },
     {
-      "id": 562016,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Millwall FC"
-      },
-      "awayTeam": {
-        "name": "Charlton Athletic FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562022,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Birmingham City FC"
-      },
-      "awayTeam": {
-        "name": "West Ham United FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562014,
       "utcDate": "2026-12-19T12:30:00Z",
       "status": "SCHEDULED",
@@ -247,6 +203,50 @@
       }
     },
     {
+      "id": 562016,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Millwall FC"
+      },
+      "awayTeam": {
+        "name": "Charlton Athletic FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562022,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Birmingham City FC"
+      },
+      "awayTeam": {
+        "name": "West Ham United FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 564797,
       "utcDate": "2026-12-19T13:00:00Z",
       "status": "TIMED",
@@ -282,28 +282,6 @@
       },
       "awayTeam": {
         "name": "Parma Calcio 1913"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 565896,
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "Bayer 04 Leverkusen"
-      },
-      "awayTeam": {
-        "name": "Eintracht Frankfurt"
       },
       "score": {
         "fullTime": {
@@ -379,19 +357,19 @@
       }
     },
     {
-      "id": 562017,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
+      "id": 565896,
+      "utcDate": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
-        "name": "Championship"
+        "name": "Bundesliga"
       },
       "homeTeam": {
-        "name": "Burnley FC"
+        "name": "Bayer 04 Leverkusen"
       },
       "awayTeam": {
-        "name": "Stoke City FC"
+        "name": "Eintracht Frankfurt"
       },
       "score": {
         "fullTime": {
@@ -467,19 +445,19 @@
       }
     },
     {
-      "id": 560698,
+      "id": 562017,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
+      "status": "SCHEDULED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
-        "name": "Premier League"
+        "name": "Championship"
       },
       "homeTeam": {
-        "name": "AFC Bournemouth"
+        "name": "Burnley FC"
       },
       "awayTeam": {
-        "name": "Coventry City FC"
+        "name": "Stoke City FC"
       },
       "score": {
         "fullTime": {
@@ -577,6 +555,28 @@
       }
     },
     {
+      "id": 560698,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "AFC Bournemouth"
+      },
+      "awayTeam": {
+        "name": "Coventry City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 564791,
       "utcDate": "2026-12-19T15:15:00Z",
       "status": "TIMED",
@@ -665,28 +665,6 @@
       }
     },
     {
-      "id": 565898,
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "RB Leipzig"
-      },
-      "awayTeam": {
-        "name": "Borussia Dortmund"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560700,
       "utcDate": "2026-12-19T17:30:00Z",
       "status": "TIMED",
@@ -700,6 +678,28 @@
       },
       "awayTeam": {
         "name": "Tottenham Hotspur FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 565898,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Bundesliga"
+      },
+      "homeTeam": {
+        "name": "RB Leipzig"
+      },
+      "awayTeam": {
+        "name": "Borussia Dortmund"
       },
       "score": {
         "fullTime": {
@@ -775,28 +775,6 @@
       }
     },
     {
-      "id": 564793,
-      "utcDate": "2026-12-19T20:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Primera Division"
-      },
-      "homeTeam": {
-        "name": "FC Barcelona"
-      },
-      "awayTeam": {
-        "name": "Real Sociedad de Fútbol"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558799,
       "utcDate": "2026-12-19T20:00:00Z",
       "status": "TIMED",
@@ -810,6 +788,28 @@
       },
       "awayTeam": {
         "name": "SC Heerenveen"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 564793,
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Primera Division"
+      },
+      "homeTeam": {
+        "name": "FC Barcelona"
+      },
+      "awayTeam": {
+        "name": "Real Sociedad de Fútbol"
       },
       "score": {
         "fullTime": {
@@ -907,28 +907,6 @@
       }
     },
     {
-      "id": 558792,
-      "utcDate": "2026-12-20T13:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Eredivisie"
-      },
-      "homeTeam": {
-        "name": "SC Cambuur-Leeuwarden"
-      },
-      "awayTeam": {
-        "name": "FC Groningen"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558797,
       "utcDate": "2026-12-20T13:30:00Z",
       "status": "TIMED",
@@ -951,19 +929,19 @@
       }
     },
     {
-      "id": 560693,
-      "utcDate": "2026-12-20T14:00:00Z",
+      "id": 558792,
+      "utcDate": "2026-12-20T13:30:00Z",
       "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
-        "name": "Premier League"
+        "name": "Eredivisie"
       },
       "homeTeam": {
-        "name": "Brighton & Hove Albion FC"
+        "name": "SC Cambuur-Leeuwarden"
       },
       "awayTeam": {
-        "name": "Ipswich Town FC"
+        "name": "FC Groningen"
       },
       "score": {
         "fullTime": {
@@ -1017,7 +995,7 @@
       }
     },
     {
-      "id": 560694,
+      "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1026,10 +1004,10 @@
         "name": "Premier League"
       },
       "homeTeam": {
-        "name": "Nottingham Forest FC"
+        "name": "Brighton & Hove Albion FC"
       },
       "awayTeam": {
-        "name": "Everton FC"
+        "name": "Ipswich Town FC"
       },
       "score": {
         "fullTime": {
@@ -1052,6 +1030,28 @@
       },
       "awayTeam": {
         "name": "Cagliari Calcio"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560694,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Everton FC"
       },
       "score": {
         "fullTime": {
@@ -1149,28 +1149,6 @@
       }
     },
     {
-      "id": 565900,
-      "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "1. FC Union Berlin"
-      },
-      "awayTeam": {
-        "name": "TSG 1899 Hoffenheim"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560699,
       "utcDate": "2026-12-20T16:30:00Z",
       "status": "TIMED",
@@ -1184,6 +1162,28 @@
       },
       "awayTeam": {
         "name": "Manchester United FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 565900,
+      "utcDate": "2026-12-20T16:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Bundesliga"
+      },
+      "homeTeam": {
+        "name": "1. FC Union Berlin"
+      },
+      "awayTeam": {
+        "name": "TSG 1899 Hoffenheim"
       },
       "score": {
         "fullTime": {
