@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-18T00:09:06.425707+00:00",
+  "updatedAt": "2026-12-18T05:43:52.839951+00:00",
   "dateFrom": "2026-12-17",
   "dateTo": "2026-12-25",
   "matches": [
@@ -159,6 +159,28 @@
       }
     },
     {
+      "id": 562016,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Millwall FC"
+      },
+      "awayTeam": {
+        "name": "Charlton Athletic FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562022,
       "utcDate": "2026-12-19T12:30:00Z",
       "status": "SCHEDULED",
@@ -225,28 +247,6 @@
       }
     },
     {
-      "id": 562016,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Millwall FC"
-      },
-      "awayTeam": {
-        "name": "Charlton Athletic FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 564797,
       "utcDate": "2026-12-19T13:00:00Z",
       "status": "TIMED",
@@ -291,28 +291,6 @@
       }
     },
     {
-      "id": 565901,
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "FC Augsburg"
-      },
-      "awayTeam": {
-        "name": "SC Paderborn 07"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 565899,
       "utcDate": "2026-12-19T14:30:00Z",
       "status": "TIMED",
@@ -348,6 +326,28 @@
       },
       "awayTeam": {
         "name": "Hamburger SV"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 565901,
+      "utcDate": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Bundesliga"
+      },
+      "homeTeam": {
+        "name": "FC Augsburg"
+      },
+      "awayTeam": {
+        "name": "SC Paderborn 07"
       },
       "score": {
         "fullTime": {
@@ -467,6 +467,50 @@
       }
     },
     {
+      "id": 562020,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Southampton FC"
+      },
+      "awayTeam": {
+        "name": "Blackburn Rovers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560698,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "AFC Bournemouth"
+      },
+      "awayTeam": {
+        "name": "Coventry City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562018,
       "utcDate": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED",
@@ -524,50 +568,6 @@
       },
       "awayTeam": {
         "name": "Fulham FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562020,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Southampton FC"
-      },
-      "awayTeam": {
-        "name": "Blackburn Rovers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560698,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "AFC Bournemouth"
-      },
-      "awayTeam": {
-        "name": "Coventry City FC"
       },
       "score": {
         "fullTime": {
@@ -951,6 +951,28 @@
       }
     },
     {
+      "id": 560693,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Brighton & Hove Albion FC"
+      },
+      "awayTeam": {
+        "name": "Ipswich Town FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 558488,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
@@ -995,7 +1017,7 @@
       }
     },
     {
-      "id": 560693,
+      "id": 560694,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1004,10 +1026,10 @@
         "name": "Premier League"
       },
       "homeTeam": {
-        "name": "Brighton & Hove Albion FC"
+        "name": "Nottingham Forest FC"
       },
       "awayTeam": {
-        "name": "Ipswich Town FC"
+        "name": "Everton FC"
       },
       "score": {
         "fullTime": {
@@ -1030,28 +1052,6 @@
       },
       "awayTeam": {
         "name": "Cagliari Calcio"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560694,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Everton FC"
       },
       "score": {
         "fullTime": {
