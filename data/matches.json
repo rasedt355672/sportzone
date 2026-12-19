@@ -1,8 +1,8 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-18T21:16:16.079509+00:00",
-  "dateFrom": "2026-12-17",
-  "dateTo": "2026-12-25",
+  "updatedAt": "2026-12-19T00:47:55.781902+00:00",
+  "dateFrom": "2026-12-18",
+  "dateTo": "2026-12-26",
   "matches": [
     {
       "id": 558482,
@@ -51,7 +51,7 @@
     {
       "id": 565894,
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -73,7 +73,7 @@
     {
       "id": 558486,
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -88,14 +88,14 @@
       "score": {
         "fullTime": {
           "home": 1,
-          "away": 4
+          "away": 5
         }
       }
     },
     {
       "id": 562021,
       "utcDate": "2026-12-18T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -291,28 +291,6 @@
       }
     },
     {
-      "id": 565895,
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Bundesliga"
-      },
-      "homeTeam": {
-        "name": "SV 07 Elversberg"
-      },
-      "awayTeam": {
-        "name": "Hamburger SV"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 565901,
       "utcDate": "2026-12-19T14:30:00Z",
       "status": "TIMED",
@@ -348,6 +326,28 @@
       },
       "awayTeam": {
         "name": "1. FC Köln"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 565895,
+      "utcDate": "2026-12-19T14:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Bundesliga"
+      },
+      "homeTeam": {
+        "name": "SV 07 Elversberg"
+      },
+      "awayTeam": {
+        "name": "Hamburger SV"
       },
       "score": {
         "fullTime": {
@@ -1017,28 +1017,6 @@
       }
     },
     {
-      "id": 560694,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Everton FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558487,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
@@ -1052,6 +1030,28 @@
       },
       "awayTeam": {
         "name": "Cagliari Calcio"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560694,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Everton FC"
       },
       "score": {
         "fullTime": {
