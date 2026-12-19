@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-19T05:53:41.865995+00:00",
+  "updatedAt": "2026-12-19T11:25:54.572232+00:00",
   "dateFrom": "2026-12-18",
   "dateTo": "2026-12-26",
   "matches": [
@@ -379,6 +379,28 @@
       }
     },
     {
+      "id": 562015,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Norwich City FC"
+      },
+      "awayTeam": {
+        "name": "Wolverhampton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562017,
       "utcDate": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED",
@@ -445,7 +467,29 @@
       }
     },
     {
-      "id": 562015,
+      "id": 560692,
+      "utcDate": "2026-12-19T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Leeds United FC"
+      },
+      "awayTeam": {
+        "name": "Fulham FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562020,
       "utcDate": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -454,10 +498,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Norwich City FC"
+        "name": "Southampton FC"
       },
       "awayTeam": {
-        "name": "Wolverhampton Wanderers FC"
+        "name": "Blackburn Rovers FC"
       },
       "score": {
         "fullTime": {
@@ -524,50 +568,6 @@
       },
       "awayTeam": {
         "name": "Hull City AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560692,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Leeds United FC"
-      },
-      "awayTeam": {
-        "name": "Fulham FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562020,
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Southampton FC"
-      },
-      "awayTeam": {
-        "name": "Blackburn Rovers FC"
       },
       "score": {
         "fullTime": {
@@ -951,6 +951,28 @@
       }
     },
     {
+      "id": 560697,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Sunderland AFC"
+      },
+      "awayTeam": {
+        "name": "Crystal Palace FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "TIMED",
@@ -986,28 +1008,6 @@
       },
       "awayTeam": {
         "name": "AC Monza"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560697,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Sunderland AFC"
-      },
-      "awayTeam": {
-        "name": "Crystal Palace FC"
       },
       "score": {
         "fullTime": {
