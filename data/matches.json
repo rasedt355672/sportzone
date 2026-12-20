@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-20T18:42:00.845046+00:00",
+  "updatedAt": "2026-12-20T22:06:12.790371+00:00",
   "dateFrom": "2026-12-19",
   "dateTo": "2026-12-27",
   "matches": [
@@ -533,6 +533,28 @@
       }
     },
     {
+      "id": 564792,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Primera Division"
+      },
+      "homeTeam": {
+        "name": "CA Osasuna"
+      },
+      "awayTeam": {
+        "name": "Villarreal CF"
+      },
+      "score": {
+        "fullTime": {
+          "home": 1,
+          "away": 3
+        }
+      }
+    },
+    {
       "id": 560700,
       "utcDate": "2026-12-19T17:30:00Z",
       "status": "FINISHED",
@@ -573,28 +595,6 @@
         "fullTime": {
           "home": 2,
           "away": 0
-        }
-      }
-    },
-    {
-      "id": 564792,
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Primera Division"
-      },
-      "homeTeam": {
-        "name": "CA Osasuna"
-      },
-      "awayTeam": {
-        "name": "Villarreal CF"
-      },
-      "score": {
-        "fullTime": {
-          "home": 1,
-          "away": 3
         }
       }
     },
@@ -1085,7 +1085,7 @@
     {
       "id": 558485,
       "utcDate": "2026-12-20T17:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1107,7 +1107,7 @@
     {
       "id": 564790,
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1121,7 +1121,7 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         }
       }
@@ -1129,7 +1129,7 @@
     {
       "id": 564789,
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1143,7 +1143,7 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         }
       }
@@ -1151,7 +1151,7 @@
     {
       "id": 567386,
       "utcDate": "2026-12-20T18:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1165,7 +1165,7 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         }
       }
@@ -1173,7 +1173,7 @@
     {
       "id": 565893,
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1187,15 +1187,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 558795,
       "utcDate": "2026-12-20T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1209,15 +1209,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       }
     },
     {
       "id": 558483,
       "utcDate": "2026-12-20T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1231,15 +1231,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 564796,
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1253,15 +1253,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       }
     },
     {
       "id": 567389,
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1275,8 +1275,8 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       }
     },
