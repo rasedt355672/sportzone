@@ -1,31 +1,9 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-20T14:01:17.281233+00:00",
+  "updatedAt": "2026-12-20T18:42:00.845046+00:00",
   "dateFrom": "2026-12-19",
   "dateTo": "2026-12-27",
   "matches": [
-    {
-      "id": 562022,
-      "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Birmingham City FC"
-      },
-      "awayTeam": {
-        "name": "West Ham United FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 0,
-          "away": 2
-        }
-      }
-    },
     {
       "id": 562024,
       "utcDate": "2026-12-19T12:30:00Z",
@@ -49,7 +27,7 @@
       }
     },
     {
-      "id": 562016,
+      "id": 562022,
       "utcDate": "2026-12-19T12:30:00Z",
       "status": "FINISHED",
       "minute": null,
@@ -58,15 +36,15 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Millwall FC"
+        "name": "Birmingham City FC"
       },
       "awayTeam": {
-        "name": "Charlton Athletic FC"
+        "name": "West Ham United FC"
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": 0,
+          "away": 2
         }
       }
     },
@@ -133,6 +111,28 @@
         "fullTime": {
           "home": 1,
           "away": 4
+        }
+      }
+    },
+    {
+      "id": 562016,
+      "utcDate": "2026-12-19T12:30:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Millwall FC"
+      },
+      "awayTeam": {
+        "name": "Charlton Athletic FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 1,
+          "away": 1
         }
       }
     },
@@ -533,6 +533,28 @@
       }
     },
     {
+      "id": 560700,
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Liverpool FC"
+      },
+      "awayTeam": {
+        "name": "Tottenham Hotspur FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 2,
+          "away": 1
+        }
+      }
+    },
+    {
       "id": 565898,
       "utcDate": "2026-12-19T17:30:00Z",
       "status": "FINISHED",
@@ -573,28 +595,6 @@
         "fullTime": {
           "home": 1,
           "away": 3
-        }
-      }
-    },
-    {
-      "id": 560700,
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Liverpool FC"
-      },
-      "awayTeam": {
-        "name": "Tottenham Hotspur FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 1
         }
       }
     },
@@ -777,7 +777,7 @@
     {
       "id": 564795,
       "utcDate": "2026-12-20T13:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -791,15 +791,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": 3,
+          "away": 2
         }
       }
     },
     {
       "id": 558797,
       "utcDate": "2026-12-20T13:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -814,14 +814,14 @@
       "score": {
         "fullTime": {
           "home": 1,
-          "away": 0
+          "away": 4
         }
       }
     },
     {
       "id": 558792,
       "utcDate": "2026-12-20T13:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -835,37 +835,15 @@
       },
       "score": {
         "fullTime": {
-          "home": 0,
-          "away": 0
-        }
-      }
-    },
-    {
-      "id": 560694,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Everton FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 558487,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -879,15 +857,37 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
+        }
+      }
+    },
+    {
+      "id": 560694,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Everton FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 558488,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -901,15 +901,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 560697,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -923,15 +923,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -945,15 +945,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         }
       }
     },
     {
       "id": 565897,
       "utcDate": "2026-12-20T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -967,15 +967,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 564794,
       "utcDate": "2026-12-20T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -989,15 +989,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       }
     },
     {
       "id": 567390,
       "utcDate": "2026-12-20T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1011,15 +1011,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
     {
       "id": 558796,
       "utcDate": "2026-12-20T15:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1033,15 +1033,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 565900,
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1055,15 +1055,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 5
         }
       }
     },
     {
       "id": 560699,
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1077,15 +1077,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         }
       }
     },
     {
       "id": 558485,
       "utcDate": "2026-12-20T17:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1099,15 +1099,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       }
     },
     {
       "id": 564790,
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1121,15 +1121,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 564789,
       "utcDate": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1143,15 +1143,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 567386,
       "utcDate": "2026-12-20T18:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1165,15 +1165,15 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       }
     },
     {
       "id": 565893,
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
@@ -1187,8 +1187,8 @@
       },
       "score": {
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
@@ -1479,28 +1479,6 @@
       }
     },
     {
-      "id": 562032,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Stoke City FC"
-      },
-      "awayTeam": {
-        "name": "Wrexham AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562028,
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
@@ -1633,7 +1611,7 @@
       }
     },
     {
-      "id": 562027,
+      "id": 562032,
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -1642,10 +1620,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Portsmouth FC"
+        "name": "Stoke City FC"
       },
       "awayTeam": {
-        "name": "Watford FC"
+        "name": "Wrexham AFC"
       },
       "score": {
         "fullTime": {
@@ -1778,6 +1756,28 @@
       },
       "awayTeam": {
         "name": "Bristol City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562027,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Portsmouth FC"
+      },
+      "awayTeam": {
+        "name": "Watford FC"
       },
       "score": {
         "fullTime": {
