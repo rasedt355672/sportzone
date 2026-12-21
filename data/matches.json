@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-21T07:40:39.882659+00:00",
+  "updatedAt": "2026-12-21T17:30:40.440344+00:00",
   "dateFrom": "2026-12-20",
   "dateTo": "2026-12-28",
   "matches": [
@@ -115,6 +115,28 @@
       }
     },
     {
+      "id": 560697,
+      "utcDate": "2026-12-20T14:00:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Sunderland AFC"
+      },
+      "awayTeam": {
+        "name": "Crystal Palace FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 2,
+          "away": 2
+        }
+      }
+    },
+    {
       "id": 558487,
       "utcDate": "2026-12-20T14:00:00Z",
       "status": "FINISHED",
@@ -155,28 +177,6 @@
         "fullTime": {
           "home": 4,
           "away": 0
-        }
-      }
-    },
-    {
-      "id": 560697,
-      "utcDate": "2026-12-20T14:00:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Sunderland AFC"
-      },
-      "awayTeam": {
-        "name": "Crystal Palace FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 2
         }
       }
     },
@@ -753,6 +753,28 @@
       }
     },
     {
+      "id": 560709,
+      "utcDate": "2026-12-26T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Tottenham Hotspur FC"
+      },
+      "awayTeam": {
+        "name": "AFC Bournemouth"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 562028,
       "utcDate": "2026-12-26T15:00:00Z",
       "status": "SCHEDULED",
@@ -898,28 +920,6 @@
       },
       "awayTeam": {
         "name": "Wrexham AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560709,
-      "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Tottenham Hotspur FC"
-      },
-      "awayTeam": {
-        "name": "AFC Bournemouth"
       },
       "score": {
         "fullTime": {
