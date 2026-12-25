@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-25T07:21:15.307570+00:00",
+  "updatedAt": "2026-12-25T14:59:18.294491+00:00",
   "dateFrom": "2026-12-24",
   "dateTo": "2027-01-01",
   "matches": [
@@ -665,28 +665,6 @@
       }
     },
     {
-      "id": 562047,
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Bristol City FC"
-      },
-      "awayTeam": {
-        "name": "Stoke City FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562043,
       "utcDate": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
@@ -753,7 +731,7 @@
       }
     },
     {
-      "id": 562042,
+      "id": 562047,
       "utcDate": "2026-12-29T19:45:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -762,10 +740,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Norwich City FC"
+        "name": "Bristol City FC"
       },
       "awayTeam": {
-        "name": "Charlton Athletic FC"
+        "name": "Stoke City FC"
       },
       "score": {
         "fullTime": {
@@ -854,6 +832,28 @@
       },
       "awayTeam": {
         "name": "Bolton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562042,
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Norwich City FC"
+      },
+      "awayTeam": {
+        "name": "Charlton Athletic FC"
       },
       "score": {
         "fullTime": {
