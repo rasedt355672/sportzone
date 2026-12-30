@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-30T11:30:41.919765+00:00",
+  "updatedAt": "2026-12-30T18:58:54.122230+00:00",
   "dateFrom": "2026-12-29",
   "dateTo": "2027-01-06",
   "matches": [
@@ -93,6 +93,50 @@
       }
     },
     {
+      "id": 562040,
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Watford FC"
+      },
+      "awayTeam": {
+        "name": "Wolverhampton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 0,
+          "away": 0
+        }
+      }
+    },
+    {
+      "id": 562046,
+      "utcDate": "2026-12-29T19:45:00Z",
+      "status": "FINISHED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Middlesbrough FC"
+      },
+      "awayTeam": {
+        "name": "Bolton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": 3,
+          "away": 2
+        }
+      }
+    },
+    {
       "id": 562042,
       "utcDate": "2026-12-29T19:45:00Z",
       "status": "FINISHED",
@@ -154,50 +198,6 @@
       "score": {
         "fullTime": {
           "home": 4,
-          "away": 2
-        }
-      }
-    },
-    {
-      "id": 562040,
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Watford FC"
-      },
-      "awayTeam": {
-        "name": "Wolverhampton Wanderers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 0,
-          "away": 0
-        }
-      }
-    },
-    {
-      "id": 562046,
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Middlesbrough FC"
-      },
-      "awayTeam": {
-        "name": "Bolton Wanderers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 3,
           "away": 2
         }
       }
@@ -379,50 +379,6 @@
       }
     },
     {
-      "id": 560717,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Manchester United FC"
-      },
-      "awayTeam": {
-        "name": "Sunderland AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560713,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Coventry City FC"
-      },
-      "awayTeam": {
-        "name": "Brentford FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560715,
       "utcDate": "2026-12-30T19:30:00Z",
       "status": "TIMED",
@@ -458,6 +414,50 @@
       },
       "awayTeam": {
         "name": "AFC Bournemouth"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560717,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Manchester United FC"
+      },
+      "awayTeam": {
+        "name": "Sunderland AFC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560713,
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Coventry City FC"
+      },
+      "awayTeam": {
+        "name": "Brentford FC"
       },
       "score": {
         "fullTime": {
@@ -577,50 +577,6 @@
       }
     },
     {
-      "id": 562056,
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Norwich City FC"
-      },
-      "awayTeam": {
-        "name": "Lincoln City FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562058,
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Wrexham AFC"
-      },
-      "awayTeam": {
-        "name": "Bolton Wanderers FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 562054,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
@@ -687,7 +643,7 @@
       }
     },
     {
-      "id": 562057,
+      "id": 562056,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -696,10 +652,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Swansea City AFC"
+        "name": "Norwich City FC"
       },
       "awayTeam": {
-        "name": "Charlton Athletic FC"
+        "name": "Lincoln City FC"
       },
       "score": {
         "fullTime": {
@@ -709,7 +665,7 @@
       }
     },
     {
-      "id": 562053,
+      "id": 562058,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -718,10 +674,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Derby County FC"
+        "name": "Wrexham AFC"
       },
       "awayTeam": {
-        "name": "Blackburn Rovers FC"
+        "name": "Bolton Wanderers FC"
       },
       "score": {
         "fullTime": {
@@ -788,6 +744,50 @@
       },
       "awayTeam": {
         "name": "Queens Park Rangers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562057,
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Swansea City AFC"
+      },
+      "awayTeam": {
+        "name": "Charlton Athletic FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562053,
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Derby County FC"
+      },
+      "awayTeam": {
+        "name": "Blackburn Rovers FC"
       },
       "score": {
         "fullTime": {
@@ -907,28 +907,6 @@
       }
     },
     {
-      "id": 558474,
-      "utcDate": "2027-01-02T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Serie A"
-      },
-      "homeTeam": {
-        "name": "Torino FC"
-      },
-      "awayTeam": {
-        "name": "Venezia FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558478,
       "utcDate": "2027-01-02T14:00:00Z",
       "status": "TIMED",
@@ -951,41 +929,19 @@
       }
     },
     {
-      "id": 560727,
-      "utcDate": "2027-01-02T15:00:00Z",
+      "id": 558474,
+      "utcDate": "2027-01-02T14:00:00Z",
       "status": "TIMED",
       "minute": null,
       "stage": "REGULAR_SEASON",
       "competition": {
-        "name": "Premier League"
+        "name": "Serie A"
       },
       "homeTeam": {
-        "name": "Liverpool FC"
+        "name": "Torino FC"
       },
       "awayTeam": {
-        "name": "Coventry City FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560723,
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Brentford FC"
-      },
-      "awayTeam": {
-        "name": "Crystal Palace FC"
+        "name": "Venezia FC"
       },
       "score": {
         "fullTime": {
@@ -1030,6 +986,50 @@
       },
       "awayTeam": {
         "name": "Ipswich Town FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560727,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Liverpool FC"
+      },
+      "awayTeam": {
+        "name": "Coventry City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560723,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Brentford FC"
+      },
+      "awayTeam": {
+        "name": "Crystal Palace FC"
       },
       "score": {
         "fullTime": {
@@ -1215,28 +1215,6 @@
       }
     },
     {
-      "id": 559590,
-      "utcDate": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "AS Monaco FC"
-      },
-      "awayTeam": {
-        "name": "OGC Nice"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 564805,
       "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
@@ -1294,6 +1272,28 @@
       },
       "awayTeam": {
         "name": "Stade Rennais FC 1901"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559590,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "AS Monaco FC"
+      },
+      "awayTeam": {
+        "name": "OGC Nice"
       },
       "score": {
         "fullTime": {
@@ -1501,28 +1501,6 @@
       }
     },
     {
-      "id": 559591,
-      "utcDate": "2027-01-03T16:15:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "Paris FC"
-      },
-      "awayTeam": {
-        "name": "Le Havre AC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 559593,
       "utcDate": "2027-01-03T16:15:00Z",
       "status": "TIMED",
@@ -1536,6 +1514,28 @@
       },
       "awayTeam": {
         "name": "RC Strasbourg Alsace"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559591,
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "Paris FC"
+      },
+      "awayTeam": {
+        "name": "Le Havre AC"
       },
       "score": {
         "fullTime": {
@@ -1809,28 +1809,6 @@
       }
     },
     {
-      "id": 560735,
-      "utcDate": "2027-01-05T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Brighton & Hove Albion FC"
-      },
-      "awayTeam": {
-        "name": "AFC Bournemouth"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560738,
       "utcDate": "2027-01-05T19:30:00Z",
       "status": "TIMED",
@@ -1853,7 +1831,7 @@
       }
     },
     {
-      "id": 560732,
+      "id": 560735,
       "utcDate": "2027-01-05T19:30:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1862,10 +1840,10 @@
         "name": "Premier League"
       },
       "homeTeam": {
-        "name": "Arsenal FC"
+        "name": "Brighton & Hove Albion FC"
       },
       "awayTeam": {
-        "name": "Brentford FC"
+        "name": "AFC Bournemouth"
       },
       "score": {
         "fullTime": {
@@ -1888,6 +1866,28 @@
       },
       "awayTeam": {
         "name": "Hull City AFC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560732,
+      "utcDate": "2027-01-05T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Arsenal FC"
+      },
+      "awayTeam": {
+        "name": "Brentford FC"
       },
       "score": {
         "fullTime": {
