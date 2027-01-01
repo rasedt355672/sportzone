@@ -1,6 +1,6 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2027-01-01T02:23:35.653504+00:00",
+  "updatedAt": "2027-01-01T10:00:00.882987+00:00",
   "dateFrom": "2026-12-31",
   "dateTo": "2027-01-08",
   "matches": [
@@ -18,6 +18,28 @@
       },
       "awayTeam": {
         "name": "Wolverhampton Wanderers FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 562053,
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Championship"
+      },
+      "homeTeam": {
+        "name": "Derby County FC"
+      },
+      "awayTeam": {
+        "name": "Blackburn Rovers FC"
       },
       "score": {
         "fullTime": {
@@ -115,7 +137,7 @@
       }
     },
     {
-      "id": 562053,
+      "id": 562058,
       "utcDate": "2027-01-01T15:00:00Z",
       "status": "SCHEDULED",
       "minute": null,
@@ -124,10 +146,10 @@
         "name": "Championship"
       },
       "homeTeam": {
-        "name": "Derby County FC"
+        "name": "Wrexham AFC"
       },
       "awayTeam": {
-        "name": "Blackburn Rovers FC"
+        "name": "Bolton Wanderers FC"
       },
       "score": {
         "fullTime": {
@@ -216,28 +238,6 @@
       },
       "awayTeam": {
         "name": "Lincoln City FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 562058,
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Championship"
-      },
-      "homeTeam": {
-        "name": "Wrexham AFC"
-      },
-      "awayTeam": {
-        "name": "Bolton Wanderers FC"
       },
       "score": {
         "fullTime": {
@@ -423,6 +423,28 @@
       }
     },
     {
+      "id": 560729,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Fulham FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 560725,
       "utcDate": "2027-01-02T15:00:00Z",
       "status": "TIMED",
@@ -480,28 +502,6 @@
       },
       "awayTeam": {
         "name": "Crystal Palace FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 560729,
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Fulham FC"
       },
       "score": {
         "fullTime": {
@@ -643,6 +643,28 @@
       }
     },
     {
+      "id": 559588,
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "ES Troyes AC"
+      },
+      "awayTeam": {
+        "name": "Stade Rennais FC 1901"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 559590,
       "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
@@ -700,28 +722,6 @@
       },
       "awayTeam": {
         "name": "AJ Auxerre"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 559588,
-      "utcDate": "2027-01-02T20:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "ES Troyes AC"
-      },
-      "awayTeam": {
-        "name": "Stade Rennais FC 1901"
       },
       "score": {
         "fullTime": {
@@ -951,28 +951,6 @@
       }
     },
     {
-      "id": 559591,
-      "utcDate": "2027-01-03T16:15:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "Paris FC"
-      },
-      "awayTeam": {
-        "name": "Le Havre AC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 559593,
       "utcDate": "2027-01-03T16:15:00Z",
       "status": "TIMED",
@@ -986,6 +964,28 @@
       },
       "awayTeam": {
         "name": "RC Strasbourg Alsace"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559591,
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "Paris FC"
+      },
+      "awayTeam": {
+        "name": "Le Havre AC"
       },
       "score": {
         "fullTime": {
