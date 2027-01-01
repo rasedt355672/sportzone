@@ -1,185 +1,9 @@
 {
   "source": "Football-data.org",
-  "updatedAt": "2026-12-31T21:41:57.631150+00:00",
-  "dateFrom": "2026-12-30",
-  "dateTo": "2027-01-07",
+  "updatedAt": "2027-01-01T02:23:35.653504+00:00",
+  "dateFrom": "2026-12-31",
+  "dateTo": "2027-01-08",
   "matches": [
-    {
-      "id": 560713,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Coventry City FC"
-      },
-      "awayTeam": {
-        "name": "Brentford FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 1,
-          "away": 3
-        }
-      }
-    },
-    {
-      "id": 560715,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Newcastle United FC"
-      },
-      "awayTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 2
-        }
-      }
-    },
-    {
-      "id": 560717,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Manchester United FC"
-      },
-      "awayTeam": {
-        "name": "Sunderland AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 0
-        }
-      }
-    },
-    {
-      "id": 560712,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Fulham FC"
-      },
-      "awayTeam": {
-        "name": "Arsenal FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 1,
-          "away": 2
-        }
-      }
-    },
-    {
-      "id": 560721,
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Crystal Palace FC"
-      },
-      "awayTeam": {
-        "name": "AFC Bournemouth"
-      },
-      "score": {
-        "fullTime": {
-          "home": 0,
-          "away": 2
-        }
-      }
-    },
-    {
-      "id": 560718,
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Ipswich Town FC"
-      },
-      "awayTeam": {
-        "name": "Chelsea FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 0,
-          "away": 4
-        }
-      }
-    },
-    {
-      "id": 567400,
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Primeira Liga"
-      },
-      "homeTeam": {
-        "name": "GD Estoril Praia"
-      },
-      "awayTeam": {
-        "name": "FC Alverca"
-      },
-      "score": {
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        }
-      }
-    },
-    {
-      "id": 560714,
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Aston Villa FC"
-      },
-      "awayTeam": {
-        "name": "Liverpool FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": 2,
-          "away": 5
-        }
-      }
-    },
     {
       "id": 562059,
       "utcDate": "2027-01-01T12:30:00Z",
@@ -599,28 +423,6 @@
       }
     },
     {
-      "id": 560729,
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Fulham FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560725,
       "utcDate": "2027-01-02T15:00:00Z",
       "status": "TIMED",
@@ -678,6 +480,28 @@
       },
       "awayTeam": {
         "name": "Crystal Palace FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560729,
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Nottingham Forest FC"
+      },
+      "awayTeam": {
+        "name": "Fulham FC"
       },
       "score": {
         "fullTime": {
@@ -995,7 +819,7 @@
       }
     },
     {
-      "id": 558470,
+      "id": 558469,
       "utcDate": "2027-01-03T14:00:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1004,10 +828,10 @@
         "name": "Serie A"
       },
       "homeTeam": {
-        "name": "Como 1907"
+        "name": "Udinese Calcio"
       },
       "awayTeam": {
-        "name": "US Lecce"
+        "name": "Atalanta BC"
       },
       "score": {
         "fullTime": {
@@ -1061,7 +885,7 @@
       }
     },
     {
-      "id": 558469,
+      "id": 558470,
       "utcDate": "2027-01-03T14:00:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1070,10 +894,10 @@
         "name": "Serie A"
       },
       "homeTeam": {
-        "name": "Udinese Calcio"
+        "name": "Como 1907"
       },
       "awayTeam": {
-        "name": "Atalanta BC"
+        "name": "US Lecce"
       },
       "score": {
         "fullTime": {
@@ -1259,28 +1083,6 @@
       }
     },
     {
-      "id": 559585,
-      "utcDate": "2027-01-03T19:45:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Ligue 1"
-      },
-      "homeTeam": {
-        "name": "Racing Club de Lens"
-      },
-      "awayTeam": {
-        "name": "Paris Saint-Germain FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558477,
       "utcDate": "2027-01-03T19:45:00Z",
       "status": "TIMED",
@@ -1294,6 +1096,28 @@
       },
       "awayTeam": {
         "name": "Juventus FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 559585,
+      "utcDate": "2027-01-03T19:45:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Ligue 1"
+      },
+      "homeTeam": {
+        "name": "Racing Club de Lens"
+      },
+      "awayTeam": {
+        "name": "Paris Saint-Germain FC"
       },
       "score": {
         "fullTime": {
@@ -1435,7 +1259,7 @@
       }
     },
     {
-      "id": 560735,
+      "id": 560736,
       "utcDate": "2027-01-05T19:30:00Z",
       "status": "TIMED",
       "minute": null,
@@ -1444,10 +1268,10 @@
         "name": "Premier League"
       },
       "homeTeam": {
-        "name": "Brighton & Hove Albion FC"
+        "name": "Nottingham Forest FC"
       },
       "awayTeam": {
-        "name": "AFC Bournemouth"
+        "name": "Hull City AFC"
       },
       "score": {
         "fullTime": {
@@ -1479,28 +1303,6 @@
       }
     },
     {
-      "id": 560736,
-      "utcDate": "2027-01-05T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Nottingham Forest FC"
-      },
-      "awayTeam": {
-        "name": "Hull City AFC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 560738,
       "utcDate": "2027-01-05T19:30:00Z",
       "status": "TIMED",
@@ -1514,6 +1316,28 @@
       },
       "awayTeam": {
         "name": "Aston Villa FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560735,
+      "utcDate": "2027-01-05T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Brighton & Hove Albion FC"
+      },
+      "awayTeam": {
+        "name": "AFC Bournemouth"
       },
       "score": {
         "fullTime": {
@@ -1589,28 +1413,6 @@
       }
     },
     {
-      "id": 558468,
-      "utcDate": "2027-01-06T14:00:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Serie A"
-      },
-      "homeTeam": {
-        "name": "US Lecce"
-      },
-      "awayTeam": {
-        "name": "Parma Calcio 1913"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558459,
       "utcDate": "2027-01-06T14:00:00Z",
       "status": "TIMED",
@@ -1633,6 +1435,28 @@
       }
     },
     {
+      "id": 558468,
+      "utcDate": "2027-01-06T14:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Serie A"
+      },
+      "homeTeam": {
+        "name": "US Lecce"
+      },
+      "awayTeam": {
+        "name": "Parma Calcio 1913"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 558466,
       "utcDate": "2027-01-06T17:00:00Z",
       "status": "TIMED",
@@ -1646,6 +1470,28 @@
       },
       "awayTeam": {
         "name": "Como 1907"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560740,
+      "utcDate": "2027-01-06T19:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Crystal Palace FC"
+      },
+      "awayTeam": {
+        "name": "Chelsea FC"
       },
       "score": {
         "fullTime": {
@@ -1699,28 +1545,6 @@
       }
     },
     {
-      "id": 560740,
-      "utcDate": "2027-01-06T19:30:00Z",
-      "status": "TIMED",
-      "minute": null,
-      "stage": "REGULAR_SEASON",
-      "competition": {
-        "name": "Premier League"
-      },
-      "homeTeam": {
-        "name": "Crystal Palace FC"
-      },
-      "awayTeam": {
-        "name": "Chelsea FC"
-      },
-      "score": {
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 558467,
       "utcDate": "2027-01-06T19:45:00Z",
       "status": "TIMED",
@@ -1756,6 +1580,72 @@
       },
       "awayTeam": {
         "name": "Manchester City FC"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 558460,
+      "utcDate": "2027-01-07T17:30:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Serie A"
+      },
+      "homeTeam": {
+        "name": "US Sassuolo Calcio"
+      },
+      "awayTeam": {
+        "name": "Udinese Calcio"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 558463,
+      "utcDate": "2027-01-07T19:45:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Serie A"
+      },
+      "homeTeam": {
+        "name": "SSC Napoli"
+      },
+      "awayTeam": {
+        "name": "Cagliari Calcio"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 560734,
+      "utcDate": "2027-01-07T20:00:00Z",
+      "status": "TIMED",
+      "minute": null,
+      "stage": "REGULAR_SEASON",
+      "competition": {
+        "name": "Premier League"
+      },
+      "homeTeam": {
+        "name": "Manchester United FC"
+      },
+      "awayTeam": {
+        "name": "Newcastle United FC"
       },
       "score": {
         "fullTime": {
